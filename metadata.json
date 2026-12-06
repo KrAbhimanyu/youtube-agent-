@@ -1,0 +1,6 @@
+{
+  "name": "AI YouTube Agent",
+  "description": "End-to-end AI YouTube automation studio for niche research, scripting, voiceover, 1080p video synthesis, thumbnails, SEO, quality validation, and official YouTube Data API v3 publishing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
